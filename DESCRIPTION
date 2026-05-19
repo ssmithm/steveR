@@ -1,0 +1,29 @@
+Package: steveR
+Type: Package
+Title: Steve's Utility Functions
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Steven", "Smith",
+      email = "ssmith@cop.ufl.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: Utility functions for personal use. 
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends:
+	R (>= 4.1)
+Imports: 
+    clipr,
+    dplyr,
+    rlang,
+    tibble,
+    utils
+Suggests:
+    datapasta,
+    here,
+    testthat (>= 3.0.0)
+Config/roxygen2/version: 8.0.0
+Config/testthat/edition: 3
